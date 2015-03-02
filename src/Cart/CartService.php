@@ -19,3 +19,8 @@ class CartService
         return array_sum($this->items);
     }
 }
+
+    public function clear()
+    {
+        $this->items = [];
+    }
