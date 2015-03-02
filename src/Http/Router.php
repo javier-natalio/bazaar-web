@@ -1,0 +1,23 @@
+<?php
+namespace ShopCart\Http;
+
+class Router
+{
+    private $routes = [];
+
+    public function add($method, $path, $handler)
+    {
+        $this->routes[] = compact('method', 'path', 'handler');
+    }
+
+    public function dispatch($method, $path)
+    {
+        foreach ($this->routes as $route) {
+            if ($route['method'] === $method && $route['path'] === $path) {
+                return call_user_func($route['handler']);
+            }
+        }
+        http_response_code(404);
+        return ['error' => 'not_found'];
+    }
+}
