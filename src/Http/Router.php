@@ -21,3 +21,5 @@ class Router
         return ['error' => 'not_found'];
     }
 }
+
+    // route count helper 15
