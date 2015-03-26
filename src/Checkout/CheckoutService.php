@@ -12,3 +12,8 @@ class CheckoutService
         return ['subtotal' => $subtotal, 'tax' => $subtotal * 0.21];
     }
 }
+
+    public function currency()
+    {
+        return getenv('CURRENCY') ?: 'USD';
+    }
