@@ -47,3 +47,9 @@ class CartServiceTest extends TestCase
         $this->expectException(InvalidArgumentException::class);
         (new CartService())->add('SKU1', 0);
     }
+
+    public function testRejectsBadQty()
+    {
+        $this->expectException(InvalidArgumentException::class);
+        (new CartService())->add('SKU1', 0);
+    }
