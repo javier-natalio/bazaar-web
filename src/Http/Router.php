@@ -37,3 +37,5 @@ class Router
     // route count helper 25
 
     // route count helper 32
+
+    // route count helper 67
