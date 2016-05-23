@@ -154,3 +154,8 @@ class CartService
     {
         $this->items = [];
     }
+
+    public function clear()
+    {
+        $this->items = [];
+    }
