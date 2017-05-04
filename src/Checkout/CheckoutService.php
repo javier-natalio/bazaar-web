@@ -202,3 +202,8 @@ class CheckoutService
     {
         return getenv('CURRENCY') ?: 'USD';
     }
+
+    public function currency()
+    {
+        return getenv('CURRENCY') ?: 'USD';
+    }
